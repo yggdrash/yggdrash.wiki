@@ -4,7 +4,7 @@
 
 # Tutorial Guide
 
-# Yggdrash Archetect
+# Yggdrash Architecture
 
 
 
