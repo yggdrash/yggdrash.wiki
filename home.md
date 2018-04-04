@@ -1,21 +1,25 @@
 # Wellcome Yggdrash WIKI
 
-## This is Yggdrash World Tree
+# WhitePaper
+* [WhitePaper EN](http://cdn.yggdrash.io/docs/Yggdrash_WhitePaper_En.pdf)
+* [WhitePaper KR](http://cdn.yggdrash.io/docs/Yggdrash_WhitePaper_Kr.pdf)
 
-# Tutorial Guide
+# [Tutorial Guide](tutorial)
 
 # [Yggdrash Architecture](architecture)
 
-
-
+## This is Yggdrash World Tree
 ![Yggdrash World Tree](images/yggdrash-world-tree.jpg)
 
-#Blockchain
+# Blockchain
+## Block
+## Transaction
 
-# Akashic System
-## Akashic records
+# Storage Level
+## Akashic System
 
-## block box
+### Akashic records
+### block box
 
 ## [Road Map](roadmap)
 
