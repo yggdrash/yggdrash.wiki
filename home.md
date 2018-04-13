@@ -20,23 +20,23 @@
 # [Blockchain](blockchain)
 * 블록체인의 기술 요약
 
-## [Block](block)
-* 블록의 컨셉 및 스펙들을 기입합니다.
-
-## [Transaction](transaction)
-* 트랜잭션의 컨셉 및 스펙을 기입합니다.
+    ## [Block](block)
+    * 블록의 컨셉 및 스펙들을 기입합니다.
+    
+    ## [Transaction](transaction)
+    * 트랜잭션의 컨셉 및 스펙을 기입합니다.
 
 # [Branchs](branch)
 * _yggdrash network branchs_ 
 
-## [StemChain](branchs/stem)
-* _stem branch chain_
+    ## [StemChain](branchs/stem)
+    * _stem branch chain_
 
-## [YeedChain](branchs/yeed)
-* _yeed branchchain_
+    ## [YeedChain](branchs/yeed)
+    * _yeed branchchain_
 
-# [Reputation Chain](branchs/sacred-water-fountain)
-* _신뢰도 시스템에 대한 설명_ 
+    # [Reputation Chain](branchs/sacred-water-fountain)
+    * _신뢰도 시스템에 대한 설명_ 
 
 
 # [Consensus](consensus)
@@ -45,15 +45,15 @@
 # [Storage Layer](p2pStorage)
 * 이그드라시가 가지고 있는 p2p 파일 공유원칙등을 기입 합니다.
 
-## [Akashic System](akashic)
-* _이그드라시만의 유일한점 아카식 시스템_ 
-* _블록 재조합 방법 및 알고리즘 컨셉에 대해서 기술합니다._
+    ## [Akashic System](akashic)
+    * _이그드라시만의 유일한점 아카식 시스템_ 
+    * _블록 재조합 방법 및 알고리즘 컨셉에 대해서 기술합니다._
 
-### Akashic records
-* _모든 블록데이터의 종합에 대해서 기술합니다._
-
-### block box
-* _특정기간의 블록들의 집합, 구조에 대해서 기술 합니다._
+        ### Akashic records
+        * _모든 블록데이터의 종합에 대해서 기술합니다._
+        
+        ### block box
+        * _특정기간의 블록들의 집합, 구조에 대해서 기술 합니다._
 
 ## [Develop Kit](develop-kit)
 * _개발자 키트에 대한 소개 및 사용방법_
