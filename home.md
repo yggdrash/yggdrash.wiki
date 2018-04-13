@@ -29,13 +29,13 @@
 # [Branchs](branch)
 * _yggdrash network branchs_ 
 
-    ## [StemChain](branchs/stem)
+    ## [StemChain](stem)
     * _stem branch chain_
 
-    ## [YeedChain](branchs/yeed)
+    ## [YeedChain](yeed)
     * _yeed branchchain_
 
-    # [Reputation Chain](branchs/sacred-water-fountain)
+    # [Reputation Chain](sacred-water-fountain)
     * _신뢰도 시스템에 대한 설명_ 
 
 
