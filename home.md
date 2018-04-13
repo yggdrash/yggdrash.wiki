@@ -26,10 +26,21 @@
 ## [Transaction](transaction)
 * 트랜잭션의 컨셉 및 스펙을 기입합니다.
 
+# [Branchs](branch)
+* _yggdrash network branchs_ 
+
+## [StemChain](branchs/stem)
+* _stem branch chain_
+
+## [YeedChain](branchs/yeed)
+* _yeed branchchain_
+
+# [Reputation Chain](branchs/sacred-water-fountain)
+* _신뢰도 시스템에 대한 설명_ 
+
+
 # [Consensus](consensus)
 
-# [Reputation System](sacred-water-fountain)
-* _신뢰도 시스템에 대한 설명_ 
 
 # [Storage Layer](p2pStorage)
 * 이그드라시가 가지고 있는 p2p 파일 공유원칙등을 기입 합니다.

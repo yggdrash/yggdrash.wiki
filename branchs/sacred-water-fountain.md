@@ -1,5 +1,5 @@
 # Yggdrash Reputation System - Sacred Water Fountain
-![Sacred Water Fountain](images/yggdrash-sacred-water.png)
+![Sacred Water Fountain](../images/yggdrash-sacred-water.png)
 * _모든 시스템에서는 일부의 해악을 끼치고 싶은 집단 혹은 사람(노드)가 존재하며, 네트워크를 해치려는 악의적인 집단(노드)는 시간을 소모하여 해치려는 노력을 해야 하며, 많은 시간이 필요하므로 이는 결과적으로 이그드라시 네트워크를 지키는 방패가 된다_
 * _시간은 모든 사람(노드, 집단)들에게 평등하게 부여받은 유일한 자원이며 시간을 거스를 수도 미리 받을 수도 없는 자원이므로 이그드라시 네트워크를 유지하고, 지키는데 강력한 수단이 될 것이다_   
 
