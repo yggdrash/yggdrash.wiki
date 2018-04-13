@@ -1,13 +1,24 @@
 # Yggdrash Road Map
+* _이그드라시의 전체 로드맵_
+
 
 ## 1Q 2018 - Bootstrap
-- 설계 정리
-- 문서화
+- [설계 정리](https://yggdrash.github.io/yggdrash/docs/)
+- [문서화](https://github.com/yggdrash/yggdrash/wiki)
 - 개발방법론 정리 및 스펙 정리
+    - 애자일 방법론 사용 Scrum and all TDD
+    - [아키텍쳐 확정](architecture.md)
 - 개발 인프라 구축
+    - Github and Bitbucket
+    - GitHub is public repostory
+    - Bitbucket is private repostory
+    - Jenkins for development
+    - Amazone Webservice Setting (Luke)
+    - Trello for agile board
 
 ## 2Q 2018 - Step 1
-- 프로젝트 빌드
+- 프로젝트 빌드 (Yggdrash Project Build)
+    
 - 개발시작 
     - 스템체인, 이드체인
     - 노드 트레커
@@ -34,10 +45,9 @@
 - 이그드라시 안정화 버젼 네트워크 배포
 
 ## 3Q 2019 - MainNet
-- 이그드라시 메인넷
+- 이그드라시 메인넷 : Yggdrash Main Network lunching
     - 최소 NODE 16*
-    - 
-- 토큰스왑
+- 토큰스왑 : Token swap in main network
 - BM발굴
 
 ## 2019
