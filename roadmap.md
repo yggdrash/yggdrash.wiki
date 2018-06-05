@@ -1,6 +1,5 @@
 # Yggdrash Road Map
-* _이그드라시의 전체 로드맵_
-
+[English](roadmap-en.md)
 
 ## 1Q 2018 - Bootstrap
 - [설계 정리](https://yggdrash.github.io/yggdrash/docs/)
