@@ -1,12 +1,12 @@
 # Yggdrash Road Map
-[Korean](roadmap.md)
+[Korean](roadmap)
 
 ## 1Q 2018 - Bootstrap
 - [Design organization](https://yggdrash.github.io/yggdrash/docs/)
 - [Documentation](https://github.com/yggdrash/yggdrash/wiki)
 - Summary of development methodology and specification
     - Using agile methodology (Scrum and all TDD)
-    - [Architecture Confirmation](architecture.md)
+    - [Architecture Confirmation](architecture)
 - Development infrastructure construction
     - Github(public) and Bitbucket(private)
     - Jenkins for development

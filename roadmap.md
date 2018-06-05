@@ -1,12 +1,12 @@
 # Yggdrash Road Map
-[English](roadmap-en.md)
+[English](roadmap-en)
 
 ## 1Q 2018 - Bootstrap
 - [설계 정리](https://yggdrash.github.io/yggdrash/docs/)
 - [문서화](https://github.com/yggdrash/yggdrash/wiki)
 - 개발방법론 정리 및 스펙 정리
     - 애자일 방법론 사용 Scrum and all TDD
-    - [아키텍쳐 확정](architecture.md)
+    - [아키텍쳐 확정](architecture)
 - 개발 인프라 구축
     - Github and Bitbucket
     - GitHub is public repostory
